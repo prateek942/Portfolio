@@ -1,236 +1,43 @@
-# Prateek Kumar Pandey — Portfolio
+# Prateek Kumar Pandey — Developer Portfolio
 
-Personal portfolio website showcasing my experience, projects, technical skills, achievements, and software engineering journey.
+Personal portfolio website showcasing my production engineering experience, shipped projects, open-source pull requests, and technical skills.
 
-🌐 **Live Portfolio:** https://prateek942.github.io/Portfolio/
-
----
-
-## 👨‍💻 About
-
-I'm a Software Engineer focused on **Backend and Full-Stack Development**, with experience building enterprise software and modern web applications.
-
-Currently, I work as an **SAP ABAP Consultant at Tata Consultancy Services**, where I develop enterprise solutions, work on enhancements and integrations, debug production issues, and collaborate with cross-functional teams.
-
-Outside of my professional work, I build full-stack applications using technologies such as **Node.js, Express.js, React, Next.js, PostgreSQL, MongoDB, TypeScript, and Docker**.
+🌐 **Live Portfolio:** [prateek942.github.io/Portfolio](https://prateek942.github.io/Portfolio/)  
+📄 **Resume PDF:** [Prateek_Kumar_Pandey_Resume.pdf](https://prateek942.github.io/Portfolio/Prateek_Kumar_Pandey_Resume.pdf)
 
 ---
 
-## ✨ Portfolio Highlights
+## About
 
-* Modern responsive portfolio design
-* Dark-themed developer-focused UI
-* Responsive navigation
-* Experience timeline
-* Selected software projects
-* Technical skills grouped by domain
-* Education, certifications, and achievements
-* GitHub and contact links
-* Smooth scrolling and subtle animations
-* Reduced-motion accessibility support
+I'm a **Software Engineer** focused on **Full-Stack, Backend, and AI Systems** (1+ yr full-time production experience at **Tata Consultancy Services** for Energy Australia, plus solo shipped applications and **6 merged open-source PRs**). Available on a **10-day notice period** for Remote, Bengaluru, Hyderabad, Pune, and Delhi NCR roles.
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-### Frontend
+### 1. [The Relay](https://github.com/prateek942/The_Relay)
+Async Python/FastAPI LLM probing, request telemetry, rate-limit resilience, budget-aware admission control (`RPM/TPM/RPD/TPD`), calibrated local stand-in server, and PDF BM25 retrieval evaluation pipeline.  
+**Stack:** `Python 3.11+` `FastAPI` `asyncio` `Uvicorn` `Pytest` `BM25`
 
-* HTML5
-* CSS3
-* JavaScript
-* Responsive Design
-* SVG
+### 2. [SwiftURL](https://github.com/prateek942/SwiftURL) · [Live Demo](https://swifturl-5fxu.onrender.com/)
+Full-stack URL shortener & HTTP redirection service with JWT authentication, Zod validation, custom short codes, CRUD REST APIs, and serverless Neon PostgreSQL persistence.  
+**Stack:** `Node.js` `Express.js` `PostgreSQL` `Drizzle ORM` `JWT` `Zod`
 
-### Design & UI
-
-* IBM Plex Sans
-* IBM Plex Mono
-* Fraunces
-* CSS animations
-* Responsive layouts
-
-### Featured Technologies
-
-* React.js
-* Next.js
-* TypeScript
-* Node.js
-* Express.js
-* PostgreSQL
-* MongoDB
-* Prisma
-* Drizzle ORM
-* Tailwind CSS
-* JWT Authentication
-* Docker
-* Git & GitHub
+### 3. [LeetCode Clone](https://github.com/prateek942/Leetcode-clone) · [Live Demo](https://leetcode-clone-x3ej.onrender.com/)
+Interactive coding & automated Python test-case evaluation platform with CodeMirror editor, HMAC-SHA256 session auth, execution timeout handling, and progress tracking.  
+**Stack:** `Next.js 13` `TypeScript` `Node.js` `MongoDB` `Tailwind CSS` `Python`
 
 ---
 
-## 🚀 Featured Projects
+## Open Source
 
-### SwiftURL
-
-A URL shortening platform with authentication and link management.
-
-**Features**
-
-* JWT authentication
-* Custom short URLs
-* URL redirection
-* CRUD-based link management
-* PostgreSQL database
-* Drizzle ORM
-* Production deployment
-
-**Tech Stack**
-
-`Node.js` `Express.js` `PostgreSQL` `Drizzle ORM` `JWT`
+**6 merged pull requests** to [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops/pulls?q=is%3Apr+author%3Aprateek942+is%3Amerged) (`#7836`, `#7269`, `#6750`, `#6488`, `#6186`, `#4239`).
 
 ---
 
-### LeetCode Clone
+## Contact
 
-A coding-practice platform inspired by LeetCode.
-
-**Features**
-
-* User authentication
-* In-browser Python code editor
-* Automatic test evaluation
-* User progress tracking
-* Likes and favorites
-* Timers
-
-**Tech Stack**
-
-`Next.js` `TypeScript` `MongoDB` `Tailwind CSS`
-
----
-
-## 💼 Experience
-
-### SAP ABAP Consultant
-
-**Tata Consultancy Services · Energy Australia**
-`2025 — Present`
-
-* Develop and maintain custom ABAP reports, enhancements, and integrations.
-* Translate functional requirements into backend solutions.
-* Debug and resolve production issues through root-cause analysis.
-* Work with functional consultants and cross-functional teams.
-* Participate in code reviews, testing, and deployment activities.
-* Work within enterprise SDLC and production environments.
-
-### MERN Stack Development Intern
-
-* Built React-based single-page applications.
-* Developed Node.js/Express.js backend services.
-* Designed REST APIs.
-* Worked with MongoDB and JWT authentication.
-* Built full-stack applications through development and deployment.
-
----
-
-## 🧰 Skills
-
-| Category           | Technologies                                     |
-| ------------------ | ------------------------------------------------ |
-| **Frontend**       | React.js, Next.js, TypeScript, Tailwind CSS      |
-| **State & Data**   | Zustand, Recoil, TanStack Query                  |
-| **Backend**        | Node.js, Express.js, REST APIs                   |
-| **Databases**      | PostgreSQL, MySQL, MongoDB                       |
-| **ORM**            | Prisma, Drizzle ORM                              |
-| **Authentication** | JWT                                              |
-| **Enterprise**     | SAP ABAP, Reports, Enhancements, RFCs, Debugging |
-| **Languages**      | Python, JavaScript, TypeScript, Java, C++        |
-| **DevOps / Tools** | Git, GitHub, Docker                              |
-| **Deployment**     | Render, DigitalOcean                             |
-
----
-
-## 🏆 Achievements
-
-* 🥈 **Runner-up — Smart India Hackathon**
-* 🏅 **TCS CodeVita — Rank 2509**
-* 🌐 **Open Source Contributor — Career-OS**
-* 🎙️ **Tech Podcaster & Mentor**
-* ⚽ Organized and coordinated a college football tournament
-
----
-
-## 🎓 Education
-
-**B.Tech — Computer Science and Engineering**
-Vellore Institute of Technology, Bhopal
-`2020 — 2024`
-
----
-
-## 📁 Project Structure
-
-```text
-portfolio/
-│
-├── index.html
-├── README.md
-└── assets/
-    └── ...
-```
-
----
-
-## 🎨 Design
-
-The portfolio uses a minimal developer-focused design with:
-
-* Dark background
-* Amber and teal accent colors
-* Typography-driven hierarchy
-* Responsive layouts
-* Subtle entrance animations
-* Developer-style monospace elements
-* Technical architecture visualization
-
----
-
-## 📱 Responsive
-
-The portfolio is designed to work across:
-
-* Desktop
-* Laptop
-* Tablet
-* Mobile
-
-Navigation, project cards, skill sections, and the hero layout adapt to smaller screens.
-
----
-
-## ♿ Accessibility
-
-The website includes support for:
-
-* Responsive typography
-* Semantic HTML structure
-* Reduced-motion preferences
-* Keyboard-friendly links
-* High-contrast text and UI elements
-
----
-
-## 📬 Contact
-
-**Email:** [workwithprateekpandey@gmail.com](mailto:workwithprateekpandey@gmail.com)
-
-**GitHub:** [github.com/prateek942](https://github.com/prateek942)
-
----
-
-## ⭐ If You Like It
-
-If this portfolio or any of my projects is useful or interesting, feel free to ⭐ the repository and connect with me.
-
----
-
-### Built with curiosity, consistency, and a lot of debugging. 🚀
+- **Email:** [workwithprateekpandey@gmail.com](mailto:workwithprateekpandey@gmail.com)
+- **LinkedIn:** [linkedin.com/in/prateek942](https://www.linkedin.com/in/prateek942/)
+- **GitHub:** [github.com/prateek942](https://github.com/prateek942)
+- **LeetCode:** [leetcode.com/u/prateek942](https://leetcode.com/u/prateek942)
