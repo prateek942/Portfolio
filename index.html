@@ -368,7 +368,7 @@
         <div class="proj-head">
           <div>
             <div class="proj-title">The Relay</div>
-            <div class="proj-sub">Async LLM Probing, Telemetry &amp; Resilience Pipeline · solo project</div>
+            <div class="proj-sub">Async RAG &amp; LLM rate-limit resilience harness · solo project</div>
           </div>
           <div class="proj-links">
             <a class="proj-link" data-link="therelay" href="https://github.com/prateek942/The_Relay" target="_blank" rel="noopener" aria-label="The Relay GitHub repository">
@@ -377,8 +377,8 @@
             </a>
           </div>
         </div>
-        <p class="proj-desc">Asynchronous LLM probing, request telemetry, and resilience engineering pipeline for rate-limited OpenAI-compatible AI APIs (Groq). Features budget-aware admission control (RPM/TPM/RPD/TPD), a calibrated local FastAPI stand-in server, synthetic load generator, Pytest suite, and PDF BM25 retrieval evaluation.</p>
-        <div class="tag-row"><span class="tag">Python 3.11+</span><span class="tag">FastAPI</span><span class="tag">asyncio</span><span class="tag">Uvicorn</span><span class="tag">BM25</span><span class="tag">Pytest</span><span class="tag">LLM Telemetry</span></div>
+        <p class="proj-desc">4-level graceful-degradation controller (L0–L3) for rate-limited Groq APIs (30 RPM / 8K TPM / 200K TPD) with a 20% rolling retry budget, 30s deadlines, and retrieval-only fallback (0.0% server 429s across a 336-req overload run vs. 1.1% without budgets). Includes a single-attempt SSE streaming client splitting reasoning vs. content TTFT, a calibrated local FastAPI stand-in server (5.6s actual 429 recovery vs. 2.0s retry-after), page-locked BM25 RAG with an 18-question grader, and a 1-command zero-API-key offline demo (<code>scripts/demo.py</code>).</p>
+        <div class="tag-row"><span class="tag">Python 3.11+</span><span class="tag">FastAPI</span><span class="tag">asyncio</span><span class="tag">SSE Streaming</span><span class="tag">BM25 RAG</span><span class="tag">Pytest</span><span class="tag">Rate Limiting</span></div>
       </div>
     </div>
 
