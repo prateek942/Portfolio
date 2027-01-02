@@ -390,7 +390,7 @@
         <div class="proj-head">
           <div>
             <div class="proj-title">SwiftURL</div>
-            <div class="proj-sub">Full-stack URL shortener &amp; HTTP redirection service · solo project</div>
+            <div class="proj-sub">Hardened URL shortener &amp; atomic click-tracking service · solo project</div>
           </div>
           <div class="proj-links">
             <a class="proj-link" data-link="swifturlRepo" href="https://github.com/prateek942/SwiftURL" target="_blank" rel="noopener" aria-label="SwiftURL GitHub repository">
@@ -403,8 +403,8 @@
             </a>
           </div>
         </div>
-        <p class="proj-desc">A secure URL-shortening platform with JWT authentication, Zod request validation, custom short codes, and full CRUD link management. Deployed on Render with serverless Neon PostgreSQL and Drizzle ORM.</p>
-        <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">PostgreSQL</span><span class="tag">Drizzle ORM</span><span class="tag">JWT</span><span class="tag">Zod</span></div>
+        <p class="proj-desc">Hardened URL shortener &amp; HTTP 302 redirection service on Neon PostgreSQL + Drizzle ORM with indexed <code>user_id</code> queries, atomic click counting on <code>GET /:shortcode</code>, <code>nanoid(6)</code> collision retries (<code>409 Conflict</code>), <code>GET /health</code> checks, and <code>node --test</code> integration tests. Security hardened with <code>bcrypt</code> hashing (silent legacy upgrade), stateless JWT auth, XSS-safe DOM rendering, and strict Zod rules (<code>http/https</code>-only URLs, reserved-code blocking, UUID checks).</p>
+        <div class="tag-row"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">PostgreSQL</span><span class="tag">Drizzle ORM</span><span class="tag">bcrypt</span><span class="tag">JWT</span><span class="tag">Zod</span><span class="tag">node --test</span></div>
       </div>
     </div>
 
